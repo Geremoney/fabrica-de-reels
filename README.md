@@ -6,6 +6,7 @@ Sistema que roda no seu PC: lê um reel validado, monta o roteiro take a take, j
 
 ## Como instalar
 
+0. 📝 O passo a passo completo está no bloco de notas [`PASSO-A-PASSO-INSTALAR.txt`](PASSO-A-PASSO-INSTALAR.txt).
 1. **Baixe os 2 arquivos** desta página e deixe na pasta **Downloads**:
    - 📎 [`MANDE-ESTE-ARQUIVO-NO-CLAUDE.md`](MANDE-ESTE-ARQUIVO-NO-CLAUDE.md): esse é o arquivo que você manda no Claude.
    - 📦 [`fabrica-de-reels-completa.zip`](fabrica-de-reels-completa.zip): o sistema. Não precisa extrair.
@@ -15,10 +16,16 @@ Sistema que roda no seu PC: lê um reel validado, monta o roteiro take a take, j
 3. **Arraste o `MANDE-ESTE-ARQUIVO-NO-CLAUDE.md` para o chat do Claude** e envie.
 4. Siga a tela de **Instalação** e escolha **Completa**. O Claude instala tudo e te guia na **configuração obrigatória**.
 
+## Novidades (19/11)
+
+- Funil do link da 001 na barra lateral (visitas, checkout, vendas, por país).
+- Curva do dia: views por hora de todas as páginas, hoje x ontem.
+- Top 3 páginas da última hora, comentários ao vivo, sentinela, juiz das DMs e pré-voo das postagens.
+
 ## Importante
 
 - ⚠️ Chave e token vão no arquivo que o Claude indicar, **nunca no chat**.
-- 🎬 O motor de vídeo **Flow Turbo** é do **Jeff**: o link está no Discord.
+- 🎬 O motor de vídeo **Flow Turbo** é um programa à parte: o link está no Discord do grupo.
 - 💬 Comentário sem resposta é venda perdida. Deixe o sistema sempre ligado.
 
 ---
