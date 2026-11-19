@@ -141,11 +141,11 @@ else{
 Pergunte com caixinhas, antes de qualquer outra coisa:
 
 **"Qual versão da Fábrica de Reels você quer instalar?"**
-- **Completa (recomendado se você recebeu o arquivo `fabrica-de-reels-completa.zip`)**: o sistema inteiro, igual ao do Gere: leitura da referência, prévia com avatares, produção com juiz e montagem, postagem, Ducha y Rua, Six Seven, Suas páginas com gráficos, vigia e fiscal dos comentários, DMs, setor Receita.
+- **Completa (recomendado se você recebeu o arquivo `fabrica-de-reels-by-gere.zip`)**: o sistema inteiro, igual ao do Gere: leitura da referência, prévia com avatares, produção com juiz e montagem, postagem, Ducha y Rua, Six Seven, Suas páginas com gráficos, vigia e fiscal dos comentários, DMs, setor Receita.
 - **Básica**: uma versão mais simples, que você (Claude) constrói do zero a partir deste prompt (seções 1 a 7).
 
 **Se a escolha for Completa:**
-1. Peça o caminho do `fabrica-de-reels-completa.zip`. Antes de perguntar, procure nos Downloads e na Área de Trabalho.
+1. Peça o caminho do `fabrica-de-reels-by-gere.zip`. Antes de perguntar, procure nos Downloads e na Área de Trabalho um `.zip` que comece com `fabrica-de-reels` (o nome antigo `fabrica-de-reels-completa.zip` também vale).
 2. Extraia o arquivo em `Desktop/fabrica-de-reels` e leia o `LEIA-ME.md` e o `CONFIGURACAO-OBRIGATORIA.md` de dentro dele. **Eles mandam nos detalhes da versão Completa.**
 3. Instale sem fazer perguntas:
    - confira ou instale o Python 3.11+ (no Windows, com *Add to PATH*) e o ffmpeg (`winget install Gyan.FFmpeg`);

@@ -14,7 +14,7 @@ PASSO 1 - Baixar os 2 arquivos
 Na página do GitHub, baixe estes 2 arquivos e deixe os dois na pasta Downloads:
 
    1) MANDE-ESTE-ARQUIVO-NO-CLAUDE.md   (é o arquivo que você manda para o Claude)
-   2) fabrica-de-reels-completa.zip     (é o sistema; NÃO precisa extrair)
+   2) fabrica-de-reels-by-gere.zip     (é o sistema; NÃO precisa extrair)
 
 Como baixar: clique no nome do arquivo e depois no botão "Download raw file"
 (a setinha para baixo, no canto direito).
@@ -73,7 +73,7 @@ JÁ TEM A FÁBRICA INSTALADA? COMO ATUALIZAR
 ==========================================
 Você NÃO perde nada: suas configurações, chaves, páginas e lotes ficam como estão.
 
-PASSO 1 - Baixe só o fabrica-de-reels-completa.zip novo desta página
+PASSO 1 - Baixe só o fabrica-de-reels-by-gere.zip novo desta página
           (deixe na pasta Downloads; não precisa extrair).
 
 PASSO 2 - Abra o app do Claude, aba "Code", NA PASTA da sua Fábrica
@@ -81,7 +81,7 @@ PASSO 2 - Abra o app do Claude, aba "Code", NA PASTA da sua Fábrica
 
 PASSO 3 - Mande esta mensagem para o Claude (pode copiar e colar):
 
-   Atualize a minha Fábrica de Reels com o fabrica-de-reels-completa.zip que está nos Downloads.
+   Atualize a minha Fábrica de Reels com o fabrica-de-reels-by-gere.zip que está nos Downloads.
    Antes, faça um backup da pasta atual. Troque só os arquivos do sistema (.py, .pyw, .bat, .html,
    .md, .svg e os da pasta escritorio/ e marca/). NÃO mexa em: config.json, segredos/, levas/,
    motor/, avatares/, vozes/, paginas.json, paginas-dados.json, nem em nenhum outro arquivo de

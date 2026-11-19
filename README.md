@@ -1,4 +1,4 @@
-<p align="center"><img src="fabrica-de-reels-by-gere.png" alt="Fábrica de Reels by Gerê" width="640"></p>
+<p align="center"><img src="imagens/fabrica-de-reels-by-gere.png" alt="Fábrica de Reels by Gerê" width="640"></p>
 
 # Fábrica de Reels · by Gerê
 
@@ -9,7 +9,7 @@ Sistema que roda no seu PC: lê um reel validado, monta o roteiro take a take, j
 0. 📝 O passo a passo completo está no bloco de notas [`PASSO-A-PASSO-INSTALAR.txt`](PASSO-A-PASSO-INSTALAR.txt).
 1. **Baixe os 2 arquivos** desta página e deixe na pasta **Downloads**:
    - 📎 [`MANDE-ESTE-ARQUIVO-NO-CLAUDE.md`](MANDE-ESTE-ARQUIVO-NO-CLAUDE.md): esse é o arquivo que você manda no Claude.
-   - 📦 [`fabrica-de-reels-completa.zip`](fabrica-de-reels-completa.zip): o sistema. Não precisa extrair.
+   - 📦 [`fabrica-de-reels-by-gere.zip`](fabrica-de-reels-by-gere.zip): o sistema. Não precisa extrair.
 
    Para baixar, clique no arquivo e depois no botão **⬇ Download raw file**, no canto direito.
 2. Abra o app do **Claude** no PC, na aba **Code**.
@@ -18,7 +18,7 @@ Sistema que roda no seu PC: lê um reel validado, monta o roteiro take a take, j
 
 ## Já tem a Fábrica instalada? Como atualizar
 
-Baixe só o `fabrica-de-reels-completa.zip` novo, abra o Claude **na pasta da sua Fábrica** e siga a parte **"COMO ATUALIZAR"** do [`PASSO-A-PASSO-INSTALAR.txt`](PASSO-A-PASSO-INSTALAR.txt): ele troca só os arquivos do sistema e **não mexe** nas suas configurações, chaves, páginas e lotes.
+Baixe só o `fabrica-de-reels-by-gere.zip` novo, abra o Claude **na pasta da sua Fábrica** e siga a parte **"COMO ATUALIZAR"** do [`PASSO-A-PASSO-INSTALAR.txt`](PASSO-A-PASSO-INSTALAR.txt): ele troca só os arquivos do sistema e **não mexe** nas suas configurações, chaves, páginas e lotes.
 
 ## Novidades (19/11)
 
