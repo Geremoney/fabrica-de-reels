@@ -69,4 +69,26 @@ Dicas
 - O motor de vídeo (Flow Turbo) é um programa à parte; o link está no Discord do grupo.
 - Qualquer dúvida, pergunte para o Claude dentro da pasta do sistema: ele já vem configurado para te ajudar.
 
+JÁ TEM A FÁBRICA INSTALADA? COMO ATUALIZAR
+==========================================
+Você NÃO perde nada: suas configurações, chaves, páginas e lotes ficam como estão.
+
+PASSO 1 - Baixe só o fabrica-de-reels-completa.zip novo desta página
+          (deixe na pasta Downloads; não precisa extrair).
+
+PASSO 2 - Abra o app do Claude, aba "Code", NA PASTA da sua Fábrica
+          (a mesma pasta onde está o ligar.bat).
+
+PASSO 3 - Mande esta mensagem para o Claude (pode copiar e colar):
+
+   Atualize a minha Fábrica de Reels com o fabrica-de-reels-completa.zip que está nos Downloads.
+   Antes, faça um backup da pasta atual. Troque só os arquivos do sistema (.py, .pyw, .bat, .html,
+   .md, .svg e os da pasta escritorio/ e marca/). NÃO mexa em: config.json, segredos/, levas/,
+   motor/, avatares/, vozes/, paginas.json, paginas-dados.json, nem em nenhum outro arquivo de
+   dados .json que já exista. Depois religue o sistema e confira se a tela abre em
+   http://127.0.0.1:5400 sem erro.
+
+PASSO 4 - Quando o Claude terminar, abra a tela (atalho "Fabrica de Reels").
+          Se a tela ainda parecer a antiga, aperte Ctrl + F5 uma vez.
+
 Fábrica de Reels · desenvolvido por Gerê

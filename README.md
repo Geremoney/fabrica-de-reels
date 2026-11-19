@@ -16,6 +16,10 @@ Sistema que roda no seu PC: lê um reel validado, monta o roteiro take a take, j
 3. **Arraste o `MANDE-ESTE-ARQUIVO-NO-CLAUDE.md` para o chat do Claude** e envie.
 4. Siga a tela de **Instalação** e escolha **Completa**. O Claude instala tudo e te guia na **configuração obrigatória**.
 
+## Já tem a Fábrica instalada? Como atualizar
+
+Baixe só o `fabrica-de-reels-completa.zip` novo, abra o Claude **na pasta da sua Fábrica** e siga a parte **"COMO ATUALIZAR"** do [`PASSO-A-PASSO-INSTALAR.txt`](PASSO-A-PASSO-INSTALAR.txt): ele troca só os arquivos do sistema e **não mexe** nas suas configurações, chaves, páginas e lotes.
+
 ## Novidades (19/11)
 
 - Funil do link da 001 na barra lateral (visitas, checkout, vendas, por país).
