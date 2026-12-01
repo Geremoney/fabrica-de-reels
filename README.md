@@ -20,6 +20,16 @@ Sistema que roda no seu PC: lê um reel validado, monta o roteiro take a take, j
 
 Baixe só o `fabrica-de-reels-by-gere.zip` novo, abra o Claude **na pasta da sua Fábrica** e siga a parte **"COMO ATUALIZAR"** do [`PASSO-A-PASSO-INSTALAR.txt`](PASSO-A-PASSO-INSTALAR.txt): ele troca só os arquivos do sistema e **não mexe** nas suas configurações, chaves, páginas e lotes.
 
+## Novidades (01/12)
+
+- Funil do link com bandeira por país: para links com pressell, o funil mostra 4 camadas (pressell → página → checkout → vendas).
+- Bloco vermelho "Fora do ar no Facebook": avisa a página que o Facebook travou (postagens que não aparecem, confirmação de identidade).
+- Takes refeitos respeitam o idioma do roteiro (antes podiam sair em inglês num lote em outro idioma).
+- Foto de partida segue a roupa da prévia aprovada (antes podia trocar por outra roupa).
+- Montagem pode manter a ação do começo de um take (ex.: derramar algo antes de falar).
+- Stories, app do celular, leitura do funil sem navegador aberto e várias correções de estabilidade.
+- Correção: o bloco de vendas da 001 não carregava na versão de 19/11.
+
 ## Novidades (19/11)
 
 - Funil do link da 001 na barra lateral (visitas, checkout, vendas, por país).
